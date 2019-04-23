@@ -18,9 +18,11 @@ And later:
 This is a quick roadmap of where this is going.  
 
 1. Basic CWC/bitoip implementations with minimum complexity, so going as far as:
-* ability to send/receive morse
+* ability to send/receive morse and is usable/not horrible. quirks are okay but not too many.
 * works on a local network
 * works on a single-channel reflector
+
+This is the MVP feature set. Includes hardware support on Pi or arduino and via serial port.
 
 2. Channels
 * reflectors get channels
